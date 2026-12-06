@@ -1,7 +1,5 @@
-// ignore_for_file: non_constant_identifier_names
-
-String baseUrl = "http://72.61.224.170:9123";
-String cmsBaseUrl = "http://72.61.224.170:9124";
+String baseUrl = "https://medivo.co.in";
+String cmsBaseUrl = "https://medivo.co.in";
 
 class EndPoints {
   static final create_account = "/api/chef-level-app-bff/v1/user-engagement/v1/create-account";
